@@ -1,0 +1,90 @@
+.navbar {
+    background-color: #FFF2E0;
+}
+
+.navbar-toggler-icon {
+    color: black;
+}
+
+@keyframes typing {
+    from {
+        width: 0
+    }
+
+    to {
+        width: 100%
+    }
+}
+
+@keyframes blink {
+    50% {
+        border-color: transparent
+    }
+}
+
+.typewriter {
+    overflow: hidden;
+    border-right: 2px solid white;
+    white-space: nowrap;
+    animation:
+        typing 4s steps(40, end) forwards,
+        blink 0.75s step-end infinite;
+    display: inline-block;
+    width: 0;
+    /* Will expand during typing */
+}
+
+.animate-scale-fade {
+    transform: scale(0.95);
+    opacity: 0;
+    transition: all 0.3s ease-in-out;
+}
+
+.modal.fade.show .animate-scale-fade {
+    transform: scale(1);
+    opacity: 1;
+}
+
+.form-control,
+.form-select {
+    transition: box-shadow 0.2s ease;
+}
+
+.form-control:focus,
+.form-select:focus {
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+.btn {
+    transition: all 0.2s ease-in-out;
+}
+
+.btn:hover {
+    transform: scale(1.03);
+}
+.promise-card {
+  transition: transform 0.4s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.promise-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+  background-color: #f8f9fa;
+}
+
+.promise-icon {
+  transition: transform 0.3s ease;
+}
+
+.promise-card:hover .promise-icon {
+  transform: rotate(10deg) scale(1.2);
+}
+.service-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.15);
+  border-color: #0d6efd;
+}

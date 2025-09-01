@@ -1,0 +1,88 @@
+.about-hero {
+  position: relative;
+  overflow: hidden;
+}
+
+.bg-gradient {
+  background: linear-gradient(to right, #1e3c72, #2a5298);
+}
+.about-page {
+  animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0 }
+  to { opacity: 1 }
+}
+
+.about-hero h1, .about-hero p {
+  animation: slideInUp 1s ease-out;
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.card-img-top {
+  height: 200px;
+  object-fit: contain;
+  background: #f8f9fa;
+}
+.list-group-item {
+  font-size: 0.95rem;
+}
+.contact-form-wrapper {
+  background-color: #fff;
+}
+
+.contact-form {
+  max-width: 500px;
+  background-color: #f8f9fa;
+  transition: all 0.3s ease-in-out;
+}
+
+.contact-form input,
+.contact-form textarea {
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  box-shadow: 0 0 8px rgba(111, 66, 193, 0.3);
+  border-color: #6f42c1;
+}
+
+.text-purple {
+  color: #6f42c1;
+}
+
+.btn-purple {
+  background-color: #6f42c1;
+  color: white;
+  border: none;
+  transition: all 0.3s ease-in-out;
+  border-radius: 8px;
+}
+
+.btn-purple:hover {
+  background-color: #5a379f;
+  transform: scale(1.05);
+  box-shadow: 0 4px 14px rgba(111, 66, 193, 0.3);
+}
+.hover-shadow:hover {
+  transform: translateY(-5px);
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+input:focus, textarea:focus {
+  border-color: #198754 !important;
+  box-shadow: 0 0 0 0.25rem rgba(25, 135, 84, 0.25) !important;
+}
